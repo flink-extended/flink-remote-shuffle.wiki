@@ -2,7 +2,6 @@
 
 - [Overview](#overview)
 - [Supported Flink Version](#supported-flink-version)
-- [Document](#document)
 - [Building from Source](#building-from-source)
 - [Example](#example)
 - [How to Contribute](#how-to-contribute)
