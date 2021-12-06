@@ -162,7 +162,7 @@ Please join the Slack channel by clicking this [invitation](https://join.slack.c
 Chinese:
 
 <div align="center">
-<img src="./docs/imgs/support-zh.jpeg" width="30%"/>
+<img src="https://raw.githubusercontent.com/flink-extended/flink-remote-shuffle/main/docs/imgs/support-zh.jpeg" width="30%"/>
 </div>
 
 ## Acknowledge
